@@ -34,7 +34,7 @@
         "@types/semver": "^7.7.1",
         "csstype": "^3.2.3",
         "dotenv": "^17.4.2",
-        "esbuild": "^0.28.0",
+        "esbuild": "^0.28.1",
         "fuse.js": "^7.3.0",
         "node-gyp": "^12.3.0",
         "open": "^11.0.0",
